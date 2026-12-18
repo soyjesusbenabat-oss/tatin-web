@@ -10,8 +10,8 @@ module.exports = async function handler(req, res) {
   }
 
   const payload = {
-    sender:  { name: 'Tatin* Web', email: 'info@tatindemanzana.com' },
-    to:      [{ email: 'carolina@tatindemanzana.com', name: 'Carolina Escudé' }],
+    sender:  { name: 'Tatin* Web', email: 'infotantindemanzana@gmail.com' },
+    to:      [{ email: 'infotantindemanzana@gmail.com', name: 'Tatín de Manzana' }],
     replyTo: { email, name },
     subject: `Nueva idea de ${name} · Tatin*`,
     htmlContent: `
